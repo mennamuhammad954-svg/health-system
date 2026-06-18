@@ -1,0 +1,143 @@
+/* General Style */
+
+body{
+    margin:0;
+    padding:0;
+    font-family:Tahoma, sans-serif;
+    background-color:#eef2f7;
+}
+
+.container{
+    width:380px;
+    margin:60px auto;
+    background-color:#ffffff;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+h2{
+    text-align:center;
+    color:#2c3e50;
+    margin-bottom:20px;
+}
+
+input,
+select{
+    width:100%;
+    padding:10px;
+    margin-top:8px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:6px;
+    font-size:14px;
+}
+
+input:focus,
+select:focus{
+    outline:none;
+    border-color:#28a745;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background-color:#28a745;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:15px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background-color:#218838;
+}
+
+.message{
+    text-align:center;
+    color:green;
+    margin-top:10px;
+}
+
+.error{
+    text-align:center;
+    color:red;
+    margin-top:10px;
+}
+
+/* Home Page */
+
+.dashboard{
+    width:500px;
+    margin:80px auto;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+.dashboard h2{
+    color:#34495e;
+}
+
+.links{
+    margin-top:20px;
+}
+
+.links a{
+    text-decoration:none;
+    margin:5px;
+    padding:10px 15px;
+    background:#3498db;
+    color:white;
+    border-radius:5px;
+    display:inline-block;
+}
+
+.links a:hover{
+    background:#2980b9;
+}
+
+/* Logout Button */
+
+.logout{
+    background:#dc3545 !important;
+}
+
+.logout:hover{
+    background:#c82333 !important;
+}
+.dashboard p{
+    color:#555;
+    margin-bottom:20px;
+    font-size:16px;
+}
+
+.links{
+    margin-top:15px;
+}
+
+.links a{
+    text-decoration:none;
+    padding:10px 15px;
+    margin:5px;
+    display:inline-block;
+    border-radius:6px;
+    background:#3498db;
+    color:white;
+}
+
+.links a:hover{
+    background:#2980b9;
+}
+
+.logout{
+    background:#dc3545 !important;
+}
+
+.logout:hover{
+    background:#bb2d3b !important;
+}
